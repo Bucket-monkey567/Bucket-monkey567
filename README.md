@@ -1,8 +1,4 @@
-<h1 align="center">Hello!👋</h1>
-
-###
-
-<p align="left">My name is Mrinal Jha</p>
+<h1 align="center">Hello!👋 My name is Mrinal Jha</h1>
 
 ###
 
