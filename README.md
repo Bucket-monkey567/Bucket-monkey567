@@ -48,6 +48,25 @@ https://vibemap-app.vercel.app/</p>
 
 ###
 
+<h3>Orb-it🌎</h3>
+<p align="left">Full-stack/Hackathon member for the NASA Space Apps Challenge 2026: Dancing with the SARs.:
+<ul>
+  <li>Live map service of North America which uses NISAR satellite data to turn it into level 3 data
+  <li>Able to show and explain how the satellite reads the data through the about page
+  <li>Able to read and show forest fires, floods, earthquakes and vegetation. 
+  <li>Real-time updates via EarthData
+  <li>Lightweight, responsive design using Next.js and Tailwind CSS
+  <li>Map rendering with Leaflet.js and EarthData
+</ul>
+<br>
+<br>
+NASA space apps page:<br>https://www.spaceappschallenge.org/2026/find-a-team/goofy-goobers2/?tab=project
+<br>
+<br>
+Website:
+<br>
+https://orb-it-orcin.vercel.app/</p>
+
 <h2 align="left">🚀Goals</h2>
 
 ###
